@@ -1,0 +1,175 @@
+/* about */
+
+.about_header {
+    background-color: antiquewhite;
+}
+
+.about_header_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: antiquewhite;
+}
+
+.about_logo {
+    display: flex;
+    width: 40%;
+}
+
+.about_logo img {
+    height: 50px;
+    width: auto;
+    object-fit: contain;
+    border-radius: 20%;
+    margin: 4%;
+}
+
+.about_logo span {
+    color: #022e1a;
+    align-items: center;
+    font-size: 2rem;
+    transition: color 0.3s ease;
+    margin: 4%;
+    padding: 1%;
+}
+
+.about_nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.about_nav-links li a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #022e1a;
+    transition: color 0.3s ease;
+}
+
+.about_nav-links li a:hover {
+    color: #eaff00;
+}
+
+.about_btn {
+    background: #daa520;
+    color: #333 !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.about_btn:hover {
+    background-color: #022e1a;
+    color: #ffff;
+}
+
+.about_burger {
+    display: none;
+    font-size: 24px;
+}
+
+.about_main {
+    width: 100%;
+    height: auto;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-around;
+}
+
+.main_left {
+    width: 40%;
+    height: 700px;
+    margin: 10%;
+}
+
+.name_h1 {
+    font-size: 78px;
+    margin: 10%;
+}
+
+.about_p {
+    font-size: 24px;
+    margin: 10%;
+}
+
+.about_input {
+    margin: 10%;
+    border: 1px solid orange;
+    background: #daa520;
+    color: #333 !important;
+    padding: 0.6rem 1.2rem;
+    border-radius: 20px;
+    font-weight: 500;
+    transition: background 0.3s ease;
+}
+
+.main_right {
+    width: 40%;
+    height: 700px;
+    margin: 10%;
+}
+
+.main_right img {
+    width: 100%;
+    height: 100%;
+}
+
+@media (max-width: 768px) {
+    .about {
+        display: block;
+        margin: 0;
+        padding: 0;
+    }
+    .aboyut_logo {
+        display: flex;
+        width: 80%;
+    }
+
+    .about_nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        flex-direction: column;
+        background: #123e27;
+        width: 200px;
+        padding: 1rem;
+        border: 1px solid #a6ca86e0;
+        border-radius: 4%;
+        display: none;
+    }
+
+    .about_nav-links.active {
+        display: flex;
+    }
+
+    .about_burger {
+        display: block;
+        cursor: pointer;
+        color: #123e27;
+        margin: 2%;
+    }
+
+    .about_main {
+        display: block;
+        margin: 0;
+    }
+
+    .main_left {
+        width: 70%;
+        height: 700px;
+        margin: 10%;
+    }
+
+    .main_right {
+        width: 70%;
+        height: 700px;
+        margin: 10%;
+    }
+
+    .main_right img {
+        width: 100%;
+        height: 100%;
+    }
+}
